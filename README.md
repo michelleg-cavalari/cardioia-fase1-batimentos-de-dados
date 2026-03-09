@@ -1,114 +1,134 @@
-# 🫀 CardioIA – Fase 1: Batimentos de Dados  
+# FIAP - Faculdade de Informática e Administração Paulista
 
-## 📖 Descrição do Projeto  
+<p align="center">
+<a href="https://www.fiap.com.br/">
+<img src="assets/logo-fiap.png" alt="FIAP - Faculdade de Informática e Administração Paulista" border="0" width=40% height=40%>
+</a>
+</p>
 
-Este repositório faz parte da **Fase 1 do projeto CardioIA**, desenvolvido no curso de Inteligência Artificial da FIAP.  
+<br>
 
-Nesta etapa, assumimos o papel de cientistas de dados hospitalares, com o objetivo de levantar, organizar e preparar dados que futuramente alimentarão os módulos inteligentes da plataforma CardioIA.  
+# CardioIA – Fase 1: Batimentos de Dados
 
-O foco desta fase é estruturar três tipos fundamentais de dados:
+## Nome do grupo
 
-- 📊 Dados numéricos (informações clínicas estruturadas)
-- 📚 Dados textuais (Processamento de Linguagem Natural - NLP)
-- 🖼 Dados visuais (Visão Computacional)
+CardioIA Team
 
-Essa base servirá para treinar modelos de Machine Learning, algoritmos de NLP e sistemas de Visão Computacional aplicados à cardiologia.
+## Integrantes:
 
----
+- Michelle Guedes Cavalari
 
-# 📊 Parte 1 – Dados Numéricos  
+# Descrição
 
-## 🔎 Dataset Utilizado  
+Este projeto faz parte da **Fase 1 do CardioIA**, um projeto acadêmico do curso de Inteligência Artificial da FIAP que simula o ecossistema de uma cardiologia digital inteligente.
 
-Foi utilizado o **Heart Disease Dataset**, amplamente empregado em pesquisas acadêmicas de aprendizado de máquina aplicado à cardiologia.
+Nesta etapa, os alunos assumem o papel de cientistas de dados hospitalares, responsáveis por buscar, organizar e preparar diferentes tipos de dados que futuramente alimentarão os módulos inteligentes da plataforma.
 
-O dataset contém **1026 registros clínicos de pacientes**, com variáveis como:
+O objetivo é construir uma base inicial composta por três categorias de dados:
 
-- `age` – idade
-- `sex` – sexo
-- `cp` – tipo de dor torácica
-- `trestbps` – pressão arterial em repouso
-- `chol` – colesterol sérico
-- `fbs` – glicemia em jejum
-- `restecg` – resultado do eletrocardiograma em repouso
-- `thalach` – frequência cardíaca máxima
-- `exang` – angina induzida por exercício
-- `ca` – número de vasos principais afetados
-- `target` – presença de doença cardíaca
+- **Dados numéricos** relacionados a pacientes cardíacos
+- **Dados textuais** sobre doenças cardiovasculares
+- **Dados visuais** de exames cardiológicos
 
-## 🏥 Relevância Clínica  
-
-Variáveis como idade, pressão arterial e colesterol são fatores clássicos de risco cardiovascular. A presença de dor torácica e angina induzida por esforço são indicadores sintomáticos importantes.  
-
-A variável `target`, que indica a presença ou ausência de doença cardíaca, permite o treinamento de modelos supervisionados de classificação para previsão de risco cardiovascular.
-
-## 🔗 Acesso ao Dataset  
-
-O conjunto completo de dados está disponível no link abaixo:  
-
-👉 **COLE AQUI O LINK DO SEU GOOGLE DRIVE**
+Esses dados serão utilizados nas próximas fases do projeto para treinar modelos de Machine Learning, algoritmos de Processamento de Linguagem Natural (NLP) e sistemas de Visão Computacional aplicados à área da saúde.
 
 ---
 
-# 📚 Parte 2 – Dados Textuais (NLP)  
+# Parte 1 – Dados Numéricos
+
+Foi utilizado o **Heart Disease Dataset**, amplamente utilizado em pesquisas de aprendizado de máquina voltadas para cardiologia.
+
+O conjunto de dados possui **1026 registros clínicos de pacientes**, contendo variáveis relevantes como:
+
+- idade
+- sexo
+- tipo de dor torácica
+- pressão arterial em repouso
+- colesterol sérico
+- glicemia em jejum
+- resultado do eletrocardiograma
+- frequência cardíaca máxima
+- presença de doença cardíaca
+
+Essas variáveis representam fatores importantes para análise de risco cardiovascular e poderão futuramente ser utilizadas para treinar modelos de classificação que auxiliem na triagem e identificação de pacientes com maior probabilidade de desenvolver doenças cardíacas.
+
+### Link para os dados
+[
+Adicionar link do dataset hospedado no Google Drive.](https://drive.google.com/drive/folders/1Q5Z9dsDvjtaA1bWt2WuHfev9xn_OFDWh?usp=sharing)
+
+---
+
+# Parte 2 – Dados Textuais (NLP)
 
 Foram selecionados dois textos científicos relacionados à saúde cardiovascular:
 
-1. Artigo sobre COVID-19 em pacientes com Doença Cardiovascular (SciELO)
-2. Artigo sobre fatores de risco e medidas antropométricas associadas à DCV (BVS)
+- Artigo sobre **COVID-19 em pacientes com Doença Cardiovascular**, obtido na base SciELO.
+- Artigo sobre **fatores de risco e medidas antropométricas associadas à Doença Cardiovascular**, obtido na Biblioteca Virtual em Saúde (BVS).
 
-Os arquivos `.txt` encontram-se na pasta `docs/` deste repositório.
+Os textos foram convertidos para formato `.txt` e armazenados na pasta **docs** deste repositório.
 
-## 🧠 Possibilidades de Análise com NLP  
+Esses materiais poderão ser explorados por algoritmos de **Processamento de Linguagem Natural**, permitindo:
 
-Esses textos poderão ser explorados por algoritmos de Processamento de Linguagem Natural para:
+- extração automática de sintomas
+- identificação de fatores de risco
+- classificação de tópicos médicos
+- análise de termos clínicos recorrentes
 
-- Extração automática de sintomas
-- Identificação de fatores de risco
-- Classificação de tópicos clínicos
-- Análise de termos médicos recorrentes
-- Construção futura de assistente virtual médico
-
-Essa abordagem permitirá integrar informações clínicas textuais com dados estruturados, fortalecendo o ecossistema inteligente do CardioIA.
+Essa abordagem possibilita integrar dados textuais com informações clínicas estruturadas dentro do ecossistema CardioIA.
 
 ---
 
-# 🖼 Parte 3 – Dados Visuais (Visão Computacional)  
+# Parte 3 – Dados Visuais (Visão Computacional)
 
-Foram reunidas **197 imagens de eletrocardiogramas (ECG)**, superando o mínimo exigido de 100 imagens.
+Foi reunido um conjunto de **197 imagens de eletrocardiogramas (ECG)**, superando o mínimo exigido de 100 imagens.
 
-O ECG é um exame fundamental para avaliação da atividade elétrica cardíaca, sendo amplamente utilizado na detecção de arritmias, isquemias e outras alterações cardíacas.
+O eletrocardiograma é um exame fundamental para avaliação da atividade elétrica do coração e pode indicar diferentes condições cardíacas, como arritmias e alterações no ritmo cardíaco.
 
-## 🤖 Aplicação em Visão Computacional  
+Essas imagens poderão ser utilizadas em futuras etapas do projeto para o desenvolvimento de algoritmos de **Visão Computacional**, capazes de:
 
-As imagens poderão ser utilizadas para:
+- detectar padrões elétricos
+- identificar arritmias
+- segmentar ondas do ECG
+- classificar exames normais e anormais
+- treinar redes neurais convolucionais (CNNs)
 
-- Detecção de padrões elétricos
-- Identificação de arritmias
-- Segmentação das ondas P, QRS e T
-- Classificação entre exames normais e anormais
-- Treinamento de redes neurais convolucionais (CNNs)
+### Link para as imagens
 
-## 🔗 Acesso às Imagens  
-
-O conjunto completo de imagens está disponível no link abaixo:
-
-👉 **COLE AQUI O LINK DA PASTA DO DRIVE**
+[Adicionar link da pasta de imagens hospedada no Google Drive.](https://drive.google.com/drive/folders/1Xvw_k9UWrAFUUahmdU0wwDIi7YuY1sVl?usp=sharing)
 
 ---
 
-# 🛡 Governança de Dados e Considerações Éticas  
+# Governança de Dados
 
-Todos os dados utilizados são públicos ou anonimizados, não contendo informações pessoais identificáveis, respeitando princípios de privacidade e governança de dados.
+Todos os dados utilizados neste projeto são **públicos ou anonimizados**, não contendo informações pessoais identificáveis.
 
-Reconhece-se que datasets públicos podem apresentar vieses demográficos, como predominância de determinado sexo ou faixa etária, o que pode impactar o desempenho de modelos de Machine Learning.  
+Também é importante considerar que datasets públicos podem apresentar **vieses demográficos**, como predominância de determinados perfis populacionais, o que pode impactar o desempenho de modelos de inteligência artificial.
 
-Essas limitações serão consideradas em fases futuras do projeto para garantir maior equidade, robustez e responsabilidade na aplicação da Inteligência Artificial na área da saúde.
+Essas limitações deverão ser analisadas em fases futuras do CardioIA para garantir maior robustez e responsabilidade no uso de dados em aplicações de saúde.
 
 ---
 
-# 🚀 Conclusão  
+# Estrutura de pastas
 
-Nesta fase, foi construída a base estruturada de dados numéricos, textuais e visuais que permitirá, nas próximas etapas do projeto CardioIA, o desenvolvimento de modelos inteligentes voltados à triagem, diagnóstico e apoio à decisão clínica.
+```
+cardioia-fase1-batimentos-de-dados
+│
+├── assets
+│   └── imagens
+│
+├── data
+│   └── heart.csv
+│
+├── docs
+│   ├── artigo_covid_dcv.txt
+│   └── fatores_risco_cardiovascular.txt
+│
+└── README.md
+```
 
-A integração entre dados estruturados, linguagem natural e imagens médicas fortalece a construção de um ecossistema digital aplicado à cardiologia moderna.
+
+# 🗃 Histórico de lançamentos
+
+* 0.1.0 - 2026
+    * Estrutura inicial do projeto
+    * Levantamento de dados numéricos, textuais e visuais
